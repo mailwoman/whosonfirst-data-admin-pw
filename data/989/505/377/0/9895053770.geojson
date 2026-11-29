@@ -9,6 +9,17 @@
     "geom:bbox":"134.25199,7.03526,134.25199,7.03526",
     "geom:latitude":7.03526,
     "geom:longitude":134.25199,
+    "gn:asciiname":"Koska",
+    "gn:country_code":"PW",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11776437,
+    "gn:latitude":7.03526,
+    "gn:longitude":134.25199,
+    "gn:modification_date":"2017-11-14",
+    "gn:name":"Koska",
+    "gn:timezone":"Pacific/Palau",
     "iso:country":"PW",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF region 85676507 (Peleliu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11776437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11776437"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":9895053770,
-    "wof:lastmodified":1795735273,
+    "wof:lastmodified":1795933078,
     "wof:name":"Koska",
     "wof:parent_id":85676507,
     "wof:placetype":"locality",
